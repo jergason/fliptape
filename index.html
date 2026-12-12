@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#121119" />
+    <meta name="description" content="A two-player reverse name game on one phone. Record a name, mimic it backward, and let a friend guess." />
+    <link rel="icon" href="./icon.svg" />
+    <link rel="apple-touch-icon" href="./icon-192.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <title>FlipTape — Reverse Name Game</title>
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <svg viewBox="0 0 40 30" aria-hidden="true"><path fill="currentColor" d="M20 4Q20 0 16.5 2.4L2 12.6Q-1 15 2 17.4L16.5 27.6Q20 30 20 26V17.5L34.5 27.6Q38 30 38 26V4Q38 0 34.5 2.4L20 12.5Z"/></svg>
+        FlipTape
+      </div>
+      <button class="help" id="help" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 4.5 2.6C12.3 12.3 12 12.6 12 14m0 3v.1"/></svg>
+        How to play
+      </button>
+    </header>
+    <main>
+      <ol class="steps" aria-label="Round progress">
+        <li><span>1</span>Record</li>
+        <li><span>2</span>Mimic</li>
+        <li><span>3</span>Guess</li>
+      </ol>
+      <div class="art" aria-hidden="true"></div>
+      <section class="prompt" aria-live="polite" aria-atomic="true">
+        <h1></h1>
+        <p></p>
+      </section>
+      <div id="controls"></div>
+      <div id="status" role="status" class="sr-only"></div>
+      <p id="error" role="alert"></p>
+    </main>
+    <dialog id="instructions" aria-labelledby="rules-title">
+      <form method="dialog">
+        <h2 id="rules-title" tabindex="-1" autofocus>How to play</h2>
+        <p>Two players, one phone. Swap roles each round.</p>
+        <ol>
+          <li><strong>Record a name</strong>Keep the guesser out of earshot. Tap the mic, say a name, then tap to stop.</li>
+          <li><strong>Mimic it backward</strong>Replay the name in reverse. Record your best imitation of those sounds.</li>
+          <li><strong>Pass it over</strong>The guesser hears your imitation reversed, guesses aloud, then checks the original.</li>
+        </ol>
+        <p class="privacy">Audio stays on this device until the next round or reload.</p>
+        <button class="cta">Got it</button>
+      </form>
+    </dialog>
+    <noscript>Enable JavaScript to play FlipTape.</noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

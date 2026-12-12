@@ -1,0 +1,96 @@
+<svg viewBox="0 0 500 310" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="shell" x2=".25" y2="1">
+      <stop stop-color="#ff99ce"/><stop offset=".42" stop-color="#ff70b1"/><stop offset="1" stop-color="#ff539e"/>
+    </linearGradient>
+    <linearGradient id="panel" x2=".1" y2="1">
+      <stop stop-color="#ff8fc5"/><stop offset="1" stop-color="#ef418e"/>
+    </linearGradient>
+    <linearGradient id="paper" x2=".95" y2=".35">
+      <stop stop-color="#fff9e7"/><stop offset="1" stop-color="#ffeecf"/>
+    </linearGradient>
+    <pattern id="rib" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 1H4" stroke="#95144e" stroke-width="1.5"/><path d="M0 2.5H4" stroke="#ffafcc"/>
+    </pattern>
+    <pattern id="hatch" width="7" height="6" patternTransform="skewX(-27)" patternUnits="userSpaceOnUse">
+      <path d="M0 0V6" stroke="#211827" stroke-width="8"/>
+    </pattern>
+    <clipPath id="label"><rect x="92" y="65" width="316" height="150" rx="12"/></clipPath>
+    <clipPath id="window"><rect x="204" y="135" width="92" height="34" rx="5"/></clipPath>
+    <g id="screw">
+      <circle r="6" fill="#ffb2d0" cy="1"/>
+      <circle r="5.7" fill="#971747"/>
+      <circle r="4.4" fill="#352235"/>
+      <path stroke="#ff8cba" stroke-width="1.3" d="M-3 0h6M0 -3v6"/>
+    </g>
+    <g id="wheel">
+      <circle r="30.5" fill="#0d0917" stroke="#443546" stroke-width="2"/>
+      <circle r="25.5" fill="#fff3da" stroke="#201424" stroke-width="2"/>
+      <circle r="20" fill="#ffa1c2" stroke="#e87c92"/>
+      <circle r="16" fill="#1a1525"/>
+      <path id="tooth" d="M-4-17H4L3-11H-3Z" fill="#fff3da"/>
+      <use href="#tooth" transform="rotate(60)"/><use href="#tooth" transform="rotate(120)"/>
+      <use href="#tooth" transform="rotate(180)"/><use href="#tooth" transform="rotate(240)"/><use href="#tooth" transform="rotate(300)"/>
+    </g>
+    <path id="star" d="M0-22Q2-3 16 0Q2 2 0 22Q-2 2-16 0Q-2-2 0-22"/>
+  </defs>
+  <g fill="#dfff5e">
+    <path d="M50 93Q11 80 17 73Q21 68 50 93M61 77Q32 44 41 41Q49 38 61 77M78 63Q67 21 76 23Q83 24 78 63"/>
+    <use href="#star" transform="translate(421 270) rotate(12) scale(.94)"/>
+    <use href="#star" transform="translate(447 274) scale(.44)"/>
+  </g>
+  <g fill="#ba9aff">
+    <use href="#star" transform="translate(454 69) rotate(12) scale(1.18)"/>
+    <use href="#star" transform="translate(470 42) scale(.47)"/>
+    <use href="#star" transform="translate(52 235) rotate(-9) scale(.92)"/>
+    <use href="#star" transform="translate(31 210) scale(.42)"/>
+  </g>
+  <g class="cassette" transform="rotate(-8 250 155)" fill="#211827">
+    <rect class="shadow" x="70" y="50" width="360" height="220" rx="16" fill="#a61e5a" stroke="#100c18" stroke-width="6"/>
+    <rect x="70" y="44" width="360" height="218" rx="15" fill="url(#shell)" stroke="#170f20" stroke-width="4"/>
+    <path d="M73 198V60Q73 47 85 47H415Q426 47 427 58" fill="none" stroke="#ffc3e7" stroke-width="3"/>
+    <path d="M77 252Q79 259 89 259H411Q423 259 427 249" fill="none" stroke="#cd2a74" stroke-width="3"/>
+    <rect x="86" y="59" width="328" height="162" rx="16" stroke="#ffadd2" fill="#d63078" stroke-width="2"/>
+    <g clip-path="url(#label)">
+      <path fill="url(#paper)" d="M92 65h316v151H92z"/>
+      <path fill="#ff416c" d="M92 126H408V152H92z"/>
+      <path fill="#ff852e" d="M92 149H408V176H92z"/>
+      <path fill="#ffca3d" d="M92 173H408V196H92z"/>
+      <path d="M92 195H408V216H92z"/>
+      <path stroke="#fdf2d8" stroke-width="2" d="M101 205h298"/>
+      <path d="M146 91H356M146 111H356" stroke="#b7aab0" stroke-width="1.2"/>
+      <rect x="105" y="78" width="33" height="34" rx="4"/>
+      <text id="side" x="121.5" y="104" fill="#fff1d5" font-size="25" font-weight="900" text-anchor="middle">A</text>
+      <path d="M363 79h32v11h-32z" fill="url(#hatch)"/>
+      <text x="378" y="113" font-size="24" font-weight="900" letter-spacing="-1" transform="skewX(-9)" dx="16" text-anchor="middle">60</text>
+      <text id="round" x="250" y="106" text-anchor="middle" font-size="36" font-family="Permanent Marker, cursive" transform="rotate(-2 250 98)">Round 01</text>
+      <path d="M253 115Q282 109 317 110Q326 112 319 113L253 117Z"/>
+      <path d="M105 138h14m-14 5h14m-14 5h14m262 33h14m-14 5h14m-14 5h14" stroke="#211827" stroke-width="2.5"/>
+    </g>
+    <rect x="92" y="65" width="316" height="150" rx="12" stroke="#271626" fill="none" stroke-width="2.8"/>
+    <rect x="128" y="117" width="244" height="72" rx="36" fill="#100c17" stroke="#ffdfa4" stroke-width="2.5"/>
+    <rect x="131" y="119" width="238" height="66" rx="33"/>
+    <g clip-path="url(#window)">
+      <path fill="#ff86b5" d="M204 135h92v34h-92z"/>
+      <circle cx="164" cy="152" r="66"/>
+      <circle cx="336" cy="152" r="57"/>
+      <path d="M233 135v9m8-9v6m9-6v11m9-11v6m8-6v9" stroke="#3c1f34" stroke-width="2"/>
+      <path d="M204 163h92" stroke="#151021" stroke-width="3"/>
+    </g>
+    <rect x="204" y="135" width="92" height="34" rx="5" fill="none" stroke="#514150" stroke-width="2"/>
+    <g transform="translate(164 152)"><use class="wheel" href="#wheel"/></g>
+    <g transform="translate(336 152) rotate(28)"><use class="wheel" href="#wheel"/></g>
+    <path fill="url(#rib)" d="M76 86h7v114h-7zm341 0h7v114h-7zM89 226h48v16H89zm274 0h48v16h-48z"/>
+    <path d="M135 261l12-34q1-3 6-3h194q4 0 6 4l12 33Z" stroke="#872044" stroke-width="2.2" fill="url(#panel)"/>
+    <path d="M139 259l11-30q1-2 4-2h191q4 0 5 3l10 29" stroke="#ffb2d6" stroke-width="2.4" fill="none"/>
+    <g fill="#211426" stroke="#b32765" stroke-width="2">
+      <circle cx="177" cy="247" r="8"/><circle cx="323" cy="247" r="8"/>
+      <rect x="202" y="235" width="12" height="12" rx="4"/><rect x="286" y="235" width="12" height="12" rx="4"/>
+    </g>
+    <use href="#screw" transform="translate(250 234) rotate(12)"/>
+    <use href="#screw" transform="translate(83 57) rotate(-22)"/>
+    <use href="#screw" transform="translate(417 57) rotate(38)"/>
+    <use href="#screw" transform="translate(83 248) rotate(18)"/>
+    <use href="#screw" transform="translate(417 248) rotate(-17)"/>
+  </g>
+</svg>
